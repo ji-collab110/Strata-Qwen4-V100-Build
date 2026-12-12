@@ -1,0 +1,66 @@
+{
+  "config": "E:/Strata-data/ab-test/qwen4-35b-a3b-v100-prod-q4lite.json",
+  "pass": 4,
+  "total": 6,
+  "rows": [
+    {
+      "label": "qa-basic",
+      "ok": true,
+      "generated": 64,
+      "decode_tps": 6.29,
+      "repetition": false,
+      "expect_found": [
+        "Paris"
+      ]
+    },
+    {
+      "label": "qa-math",
+      "ok": true,
+      "generated": 64,
+      "decode_tps": 38.91,
+      "repetition": false,
+      "expect_found": [
+        "84"
+      ]
+    },
+    {
+      "label": "continuation",
+      "ok": false,
+      "generated": 128,
+      "decode_tps": 40.96,
+      "repetition": false,
+      "expect_found": []
+    },
+    {
+      "label": "instruction",
+      "ok": true,
+      "generated": 64,
+      "decode_tps": 49.39,
+      "repetition": false,
+      "expect_found": [
+        "server",
+        "repaired"
+      ]
+    },
+    {
+      "label": "needle-8k",
+      "ok": true,
+      "generated": 128,
+      "decode_tps": 61.14,
+      "repetition": false,
+      "expect_found": [
+        "7391-ALPHA"
+      ]
+    },
+    {
+      "label": "repetition-stress",
+      "ok": false,
+      "generated": 160,
+      "decode_tps": 64.86,
+      "repetition": true,
+      "expect_found": [
+        "bottle"
+      ]
+    }
+  ]
+}

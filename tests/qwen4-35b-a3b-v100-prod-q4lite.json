@@ -1,0 +1,62 @@
+{
+  "exe": "E:/Strata-data/Strata-V100-build-q4lite/strata.exe",
+  "args": [
+    "--pack",
+    "E:/Strata-data/models/qwen4-35b-a3b-ud-q4ks/pack-trunk40",
+    "--native",
+    "E:/Strata-data/models/qwen4-35b-a3b-ud-q4ks/qwen4-35b-a3b-trunk40.gguf",
+    "--native-dense-gguf",
+    "E:/Strata-data/models/qwen4-35b-a3b-ud-q4ks/qwen4-35b-a3b-trunk40.gguf",
+    "--ple-gguf",
+    "E:/Strata-data/models/qwen4-35b-a3b-ud-q4ks/Qwen4-35B-A3B-UD-Q4_K_S-00002-of-00002.gguf",
+    "--kv",
+    "int8",
+    "--max-context",
+    "135168",
+    "--prefill",
+    "8192",
+    "--short-read",
+    "0",
+    "--spec",
+    "4",
+    "--expert-cache",
+    "3000",
+    "--expert-profile",
+    "E:/Strata-data/strata-v100-win/expert-profile.bin",
+    "--expert-profile-save",
+    "E:/Strata-data/strata-v100-win/expert-profile.bin",
+    "--vram-reserve-mib",
+    "512",
+    "--ple-io",
+    "ram"
+  ],
+  "tokenizer": "E:/Strata-data/models/qwen4-35b-a3b-ud-q4ks/pack-trunk40/tokenizer",
+  "model_name": "qwen4-35b-a3b",
+  "cwd": "E:/Strata-data/Strata-V100-build-q4lite",
+  "port": 8092,
+  "host": "127.0.0.1",
+  "parallel": 1,
+  "gpu": [
+    0
+  ],
+  "env": {
+    "CUDA_DEVICE_ORDER": "PCI_BUS_ID",
+    "CUDA_VISIBLE_DEVICES": "0",
+    "STRATA_NO_ARENA_THP": "1",
+    "STRATA_HC_V100": "1",
+    "STRATA_QFUSE": "1",
+    "STRATA_SELECT_SIMT": "1"
+  },
+  "reasoning_effort": "low",
+  "sampling": {
+    "temperature": 1.0,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "frequency_penalty": 0.0,
+    "repetition_penalty": 1.0
+  },
+  "answer_room": false,
+  "notes": "q4_lite local build 2026-12-12 (Strata-V100-git + 12-08 prefill fix, CMP0125 workaround). Official profile: --prefill 8192 --short-read 0 (batched prefill enabled, fixed)."
+}

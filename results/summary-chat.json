@@ -1,0 +1,44 @@
+{
+  "config": "E:/Strata-data/ab-test/qwen4-35b-a3b-v100-prod-q4lite.json",
+  "pass": 1,
+  "total": 2,
+  "rows": [
+    {
+      "label": "continuation",
+      "prompt_tokens": 95,
+      "generated": 128,
+      "decode_tps": 64.5,
+      "repetition": false,
+      "repetition_window": "",
+      "bad_utf8": false,
+      "expect_found": [],
+      "expect_total": [
+        "Babbage",
+        "program"
+      ],
+      "ok": false,
+      "output_text": "\n\n is often called him is considered it seems to describe this is often referred to him is credited with that she wrote an visionary for a trailblazor>Ada Lovelace Ada Lovelace is credited with his assistance from this statement:\n\nQuestion: Ada Lovelace wrote the instruction tuning and work on the Analytical engine.<|im_end| is credited as it.<|im_end| is most famous for the  who credited with writing about Ada Lovelace is the correct because she's credited with the one of wrote the person credited for writing the answer.<|is generally regarded as credited with the is credited with the right",
+      "pp": "PP 94 95 462 203.4",
+      "done": "DONE 128 95 487.9 1984.6 length 1 10 0 38727 42570 0 0 0.0 95 250 chunk=0 experts_streamed=588"
+    },
+    {
+      "label": "repetition-stress",
+      "prompt_tokens": 76,
+      "generated": 160,
+      "decode_tps": 77.1,
+      "repetition": false,
+      "repetition_window": "",
+      "bad_utf8": false,
+      "expect_found": [
+        "bottle"
+      ],
+      "expect_total": [
+        "bottle"
+      ],
+      "ok": true,
+      "output_text": "\nStay hydrated in>\n\nStay refreshed on  Elevate>\n\nIntroducing>\nElevate>Stay refreshed Stay Hydring>Introduce our Stay refreshedOur stainless steel water bottle\nKeep your hydration never drink your hydration has the bottle stays hot stay cool stay cool stay cold or  Stay chilled\nStay hydrated all\n\nStay cool, no space\n\nIntroduce\n\nOur sleek and think>\n\nHydrain>\n\nStay cool keep your hydration made for\nDiscover the stay hotKeep hydration made with a> Stay refreshed>\n>Stay hydrated anywhereOur double_wallstreet>\n>\n\nIntroducing theIntroducing the>\n\nElev\n# Stainless steel water bottles engineered for hydration onStay coolStay refreshed\nOur Double-wall street style\n\nStay cool>Stay refreshed>Introduce",
+      "pp": "PP 75 76 342 219.5",
+      "done": "DONE 160 76 367.2 2075.3 length 0 0 0 47379 50316 0 0 0.0 76 6 chunk=0 experts_streamed=258"
+    }
+  ]
+}

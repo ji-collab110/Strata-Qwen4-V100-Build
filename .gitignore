@@ -1,0 +1,22 @@
+# build output
+build/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.lib
+*.exp
+
+# model weights (way too big for git)
+*.gguf
+*.strata
+models/
+packs/
+
+# local logs / noise
+*.log
+__pycache__/
+*.pyc
+.vs/
+CMakeCache.txt
+CMakeFiles/
